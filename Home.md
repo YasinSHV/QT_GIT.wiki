@@ -1,7 +1,9 @@
 # Game Jam #1 GDD
-Version 1.0
-First Created July 21 / 2022
-Last Edited July 21 / 2022
+* > Version 1.0
+* > First Created July 21 / 2022
+* > Last Edited July 21 / 2022
+***
+
 
 **1.Project Overview**
 * [1.1 High Concept](https://github.com/YasinSHV/QT_GIT/wiki#11-high-concept)
@@ -39,8 +41,11 @@ Last Edited July 21 / 2022
 * 5.3 GameMode(s)
 * 5.4 Session Time
 
+***
+
 
 # 1.1 High Concept
 # 1.2 Core Gameplay
 # 1.3 Genre
 # 1.4 Team Members /Jobs
+***
