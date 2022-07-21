@@ -1,1 +1,2 @@
-Welcome to the QT_GIT wiki!
+# Game Jam #1 GDD
+
