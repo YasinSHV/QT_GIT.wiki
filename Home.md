@@ -38,3 +38,9 @@ Last Edited July 21 / 2022
 * 5.2 Game Controls
 * 5.3 GameMode(s)
 * 5.4 Session Time
+
+
+# 1.1 High Concept
+# 1.2 Core Gameplay
+# 1.3 Genre
+# 1.4 Team Members /Jobs
