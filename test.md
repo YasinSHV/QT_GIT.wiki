@@ -1,5 +1,10 @@
 ## Yasin Shabani Varaki
 
+a computer engineering student who likes to stay up-to-date and is interested in problem-solving and software development.
+
+***
+
+
 Computer Engineering Student  
 Mashhad, Razavi Khorasan, Iran  
 [yshabaniv@gmail.com](mailto:yshabaniv@gmail.com)  
@@ -11,7 +16,7 @@ Mashhad, Razavi Khorasan, Iran
 **Computer Skills**
 - **Software Design Patterns:**     🟩🟩🟩⬜⬜ 3/5        
 - **Version Control:**              🟩🟩🟩🟩⬜ 4/5
-- **Algorithms, Data Structures:**  🟩🟩🟩🟩⬜ 4/5
+- **Algorithms, Data Structures:**  🟩🟩🟩⬜⬜ 3/5
 - **C++:**                          🟩🟩🟩⬜⬜ 3/5
 - **Python:**                       🟩🟩⬜⬜⬜ 2/5
 - **Objective-C:**                  🟩🟩🟩🟩⬜ 4/5         
