@@ -23,17 +23,17 @@
     \begin{tikzpicture}
         \fill[blue] (0,0) rectangle (4,0.3);
         \draw (0,0) rectangle (5,0.3);
-    \end{tikzpicture}
+    \end{tikzpicture} 4/5
     \item C++ \\
     \begin{tikzpicture}
         \fill[blue] (0,0) rectangle (3,0.3);
         \draw (0,0) rectangle (5,0.3);
-    \end{tikzpicture}
+    \end{tikzpicture} 3/5
     \item Software Design Patterns \\
     \begin{tikzpicture}
         \fill[blue] (0,0) rectangle (4,0.3);
         \draw (0,0) rectangle (5,0.3);
-    \end{tikzpicture}
+    \end{tikzpicture} 4/5
 \end{itemize}
 
 \vspace{4mm}
@@ -79,8 +79,8 @@ Bachelor of Science in Computer Engineering
 \section*{Projects}
 \textbf{GitHub Repositories} \hfill \href{https://github.com/YasinSHV}{github.com/YasinSHV}
 \begin{itemize}
-    \item \href{https://github.com/YasinSHV/QT_GIT}{QT_GIT} - For QT project
-    \item \href{https://github.com/YasinSHV/Main-Project}{Main-Project} - Repository for FUM Bootcamp (C#)
+    \item \href{https://github.com/YasinSHV/QT_GIT}{QT\_GIT} - For QT project
+    \item \href{https://github.com/YasinSHV/Main-Project}{Main-Project} - Repository for FUM Bootcamp (C\#)
     \item \href{https://github.com/YasinSHV/RAKE-by-Yasin-Shabani}{RAKE-by-Yasin-Shabani} - ShaderLab
     \item \href{https://github.com/YasinSHV/Text-Editor}{Text-Editor} - A text editor in C++ using linked-lists
     \item \href{https://github.com/YasinSHV/MNISTdataset-using-KDTree-C-}{MNISTdataset-using-KDTree-C-} - KDTree and KNN for MNIST dataset (C++)
