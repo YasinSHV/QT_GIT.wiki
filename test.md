@@ -1,4 +1,4 @@
-****Yasin Shabani Varaki****
+##Yasin Shabani Varaki
 
 ***
 
@@ -11,13 +11,13 @@ Mashhad, Razavi Khorasan, Iran
 ---
 
 **Computer Skills**
-- **Software Design Patterns:**     ███▯▯ 3/5        
-- **Version Control:**              ████▯ 4/5
-- **Algorithms, Data Structures:**  ████▯ 3/5
-- **C++:**                          ███▯▯ 3/5
-- **Python:**                       ███▯▯ 2/5
-- **Objective-C:**                  ████▯ 4/5         
-- **Unity C#:**                     ████▯ 4/5         
+- **Software Design Patterns:**     🟩🟩🟩⬜⬜ 3/5        
+- **Version Control:**              🟩🟩🟩🟩⬜ 4/5
+- **Algorithms, Data Structures:**  🟩🟩🟩🟩⬜ 4/5
+- **C++:**                          🟩🟩🟩⬜⬜ 3/5
+- **Python:**                       🟩🟩⬜⬜⬜ 2/5
+- **Objective-C:**                  🟩🟩🟩🟩⬜ 4/5         
+- **Unity C#:**                     🟩🟩🟩🟩⬜ 4/5  
 
 ---
 
