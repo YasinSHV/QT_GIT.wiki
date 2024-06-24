@@ -1,6 +1,6 @@
 ## Yasin Shabani Varaki
 
-a computer engineering student who likes to stay up-to-date and is interested in problem-solving and software development.
+a computer engineering student who likes to constantly learn and is interested in problem-solving and software development.
 
 ***
 
