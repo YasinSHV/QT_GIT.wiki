@@ -11,10 +11,11 @@ Mashhad, Razavi Khorasan, Iran
 ---
 
 **Skills**
-- **Unity C#:** ████▯ 4/5
-- **C++:**      ███▯▯ 3/5
-- **Software Design Patterns:** ███▯▯ 4/5
-- **Python:** ███▯▯ 2/5
+- **Software Design Patterns:** ███▯▯ 3/5        **Version Control:**          ████▯ 4/5
+
+**C++:**        ███▯▯ 3/5
+- **Objective-C:**              ████▯ 4/5         **Python:**     ███▯▯ 2/5
+- **Unity C#:**                 ████▯ 4/5         
 
 ---
 
