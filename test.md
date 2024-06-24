@@ -1,7 +1,5 @@
 ## Yasin Shabani Varaki
 
-***
-
 Computer Engineering Student  
 Mashhad, Razavi Khorasan, Iran  
 [yshabaniv@gmail.com](mailto:yshabaniv@gmail.com)  
