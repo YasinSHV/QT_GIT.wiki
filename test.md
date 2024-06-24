@@ -56,7 +56,7 @@ Bachelor of Science in Computer Engineering
 ---
 
 **Featured Projects**
-- [Fitness Coach](https://www.linkedin.com/feed/update/urn:li:activity:7210183965402431488/) - Real-Time pose detection for fitness Software and Animation motion capture and a C# and Python Coordination project.
+- [Fitness Coach](https://www.linkedin.com/feed/update/urn:li:activity:7210183965402431488/) - Real-Time pose detection for fitness Software and Animation motion capture and a C#/Python Coordination project.
 
 **Recent GitHub Repositories**  
 - [A* PathFinding](https://github.com/YasinSHV/AStar_Simulation_Unity) - A* Algorithm Simulation.
