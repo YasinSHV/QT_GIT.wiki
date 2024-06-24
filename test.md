@@ -21,14 +21,14 @@ Mashhad, Razavi Khorasan, Iran
 **Experience**
 
 **FUM Metaverse, Mashhad, Razavi Khorasan, Iran**  
-*Unity Developer* (November 2023 - Present)
-- Developed and implemented interactive 3D environments using Unity.
-- Collaborated with cross-functional teams to deliver high-quality metaverse experiences.
+*Software Developer* (November 2023 - Present)
+- Developed and implemented VR 3D environments using Unity.
+- Collaborated with cross-functional teams to deliver high-quality VR User experience.
 
 **Ferdowsi University of Mashhad, Mashhad, Razavi Khorasan, Iran**  
 *Teaching Assistant* (December 2023 - Present)
-- Assisted in teaching courses related to software design and agile concepts.
-- Provided support to students during laboratory sessions and office hours.
+- Assisted in teaching **software design and agile concepts**.
+- Provided support to more than 40 students during laboratory sessions.
 
 **Self-employed**  
 *Intermediate Game Developer* (January 2021 - Present)
