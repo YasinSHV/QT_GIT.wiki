@@ -1,7 +1,3 @@
-Here is your updated resume including your GitHub repositories with a proficiency bar representation:
-
----
-
 **Yasin Shabani Varaki**  
 Computer Engineering Student  
 Mashhad, Razavi Khorasan, Iran  
