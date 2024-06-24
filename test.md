@@ -50,14 +50,11 @@ Bachelor of Science in Computer Engineering
 
 ---
 
-**Projects**
-**Featured**
-- [Fitness Coach](https://www.linkedin.com/feed/update/urn:li:activity:7210183965402431488/) - Real-Time pose detection for fitness Software and Animation motion capture
+**Featured Projects**
+- [Fitness Coach](https://www.linkedin.com/feed/update/urn:li:activity:7210183965402431488/) - Real-Time pose detection for fitness Software and Animation motion capture and a C# and Python Coordination project.
 
 **Recent GitHub Repositories**  
-- [A* PathFinding](https://github.com/YasinSHV/AStar_Simulation_Unity) - A* Algorithm Simulation
-- [UnderCooked](https://github.com/YasinSHV/UnderCooked) - Practice of Good Scalable Code (C\#)
-- [MusicMaster-STM32](https://github.com/YasinSHV/MusicMaster-STM32) - Music Player Built using STM32 board and Coded in Objective-C 
+- [A* PathFinding](https://github.com/YasinSHV/AStar_Simulation_Unity) - A* Algorithm Simulation.
+- [UnderCooked](https://github.com/YasinSHV/UnderCooked) - Practice of Good Scalable Code (C\#).
+- [MusicMaster-STM32](https://github.com/YasinSHV/MusicMaster-STM32) - Music Player Built using STM32 board and Coded in Objective-C.
 ---
-
-This version of your resume includes sections for contact information, top skills with proficiency bars, experience, education, and projects with links to your GitHub repositories. Adjust the content as necessary to fit additional details or preferences.
